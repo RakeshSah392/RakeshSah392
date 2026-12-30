@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="blob:https://gemini.google.com/204e9318-d7e0-475a-8816-b5a0c0b202de" width="100%" alt="Rakesh Sah - Full Stack Developer Banner" />
+  <img src="https://drive.google.com/file/d/19u3gchRcgyHCPvIrb3T_U6-UeIBLXbYk/view?usp=sharing" width="100%" alt="Rakesh Sah - Full Stack Developer Banner" />
 </p>
 
 <div align="center">
