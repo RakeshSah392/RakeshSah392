@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://drive.google.com/uc?export=view&id=19u3gchRcgyHCPvIrb3T_UeIBLXbYk"
+    src="https://raw.githubusercontent.com/RakeshSah392/RakeshSah392/main/assets/profile-banner.svg"
     width="100%"
     alt="Rakesh Sah - Full Stack Developer Banner"
   />
@@ -177,7 +177,7 @@
 
 *✨ Key Features:*
 - 🧩 *Reusable Component Architecture* built with React.js
-- 🔄 *Centralized State Management* using Redux for synchronized stock updates
+- 🔄 *Centralized State Management* via Redux for synchronized stock updates
 - 🛠️ *Reliable UI Workflows* with resolved rendering and state-synchronization edge cases
 
 *🛠️ Tech Stack:*  
