@@ -1,7 +1,10 @@
 <p align="center">
-  <img src="https://drive.google.com/file/d/19u3gchRcgyHCPvIrb3T_U6-UeIBLXbYk/view" width="100%" alt="Rakesh Sah - Full Stack Developer Banner" />
+  <img
+    src="https://drive.google.com/uc?export=view&id=19u3gchRcgyHCPvIrb3T_UeIBLXbYk"
+    width="100%"
+    alt="Rakesh Sah - Full Stack Developer Banner"
+  />
 </p>
-
 <div align="center">
 # <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="45px" alt="Wave"> Hello, I'm <span style="color:#4b9ce2;">Rakesh Sah</span>
 
